@@ -1,5 +1,5 @@
 ---
-title: "DSP、SSP、Ad Exchange、Publisher、Advertiser：一篇看懂程序化广告（Programmatic Advertising）生态"
+title: "数字广告基础（一）：DSP、SSP、Ad Exchange、Publisher、Advertiser：一篇看懂程序化广告（Programmatic Advertising）生态"
 date: 2026-12-26T10:00:00-06:00
 draft: false
 author: Author
