@@ -1,0 +1,174 @@
+baseURL: "https://thehwang.github.io/"
+title: My Digital Journal
+theme: PaperMod
+
+caches:
+  images:
+    dir: :cacheDir/images
+
+# Pagination (Hugo 0.128+ uses pagination.pagerSize)
+pagination:
+  pagerSize: 8
+
+enableRobotsTXT: true
+buildDrafts: false
+buildFuture: false
+buildExpired: false
+
+# RSS + search index
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+  section:
+    - HTML
+    - RSS
+  taxonomy:
+    - HTML
+    - RSS
+  term:
+    - HTML
+    - RSS
+
+# Taxonomy for categories / tags (enabled by default in Hugo)
+taxonomies:
+  category: categories
+  tag: tags
+
+# --- Multilingual: English + 中文 ---
+defaultContentLanguage: en
+defaultContentLanguageInSubdir: false
+
+languages:
+  en:
+    locale: en-us
+    label: English
+    weight: 1
+    title: My Digital Journal
+    contentDir: content/en
+    params:
+      languageAltTitle: English
+      DateFormat: "January 2, 2006"
+      homeInfoParams:
+        Title: "👋 Welcome to My Digital Journal"
+        Content: >
+          Hi — this is my technical learning journal. Notes on machine learning,
+          systems, and engineering, in the spirit of long-form research blogs.
+    menu:
+      main:
+        - identifier: posts
+          name: Posts
+          url: /posts/
+          weight: 10
+        - identifier: categories
+          name: Categories
+          url: /categories/
+          weight: 20
+        - identifier: tags
+          name: Tags
+          url: /tags/
+          weight: 30
+        - identifier: archives
+          name: Archives
+          url: /archives/
+          weight: 40
+        - identifier: search
+          name: Search
+          url: /search/
+          weight: 50
+        - identifier: rss
+          name: RSS
+          url: /index.xml
+          weight: 60
+
+  zh:
+    locale: zh-cn
+    label: 中文
+    weight: 2
+    title: 我的数字日记
+    contentDir: content/zh
+    params:
+      languageAltTitle: 中文
+      DateFormat: "2006年1月2日"
+      homeInfoParams:
+        Title: "👋 欢迎来到我的数字日记"
+        Content: >
+          这里记录机器学习、系统与工程方面的学习笔记，风格接近长文技术博客。
+    menu:
+      main:
+        - identifier: posts
+          name: 文章
+          url: /zh/posts/
+          weight: 10
+        - identifier: categories
+          name: 分类
+          url: /zh/categories/
+          weight: 20
+        - identifier: tags
+          name: 标签
+          url: /zh/tags/
+          weight: 30
+        - identifier: archives
+          name: 归档
+          url: /zh/archives/
+          weight: 40
+        - identifier: search
+          name: 搜索
+          url: /zh/search/
+          weight: 50
+        - identifier: rss
+          name: RSS
+          url: /zh/index.xml
+          weight: 60
+
+params:
+  env: production
+  description: "Technical learning journal — ML, systems, and engineering notes."
+  keywords: [Blog, ML, Engineering, Journal]
+  author: Author
+  defaultTheme: light
+  disableThemeToggle: false
+
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowWordCount: false
+  ShowRssButtonInSectionTermList: true
+  UseHugoToc: true
+  disableSpecial1stPost: false
+  disableScrollToTop: false
+  comments: false
+  hidemeta: false
+  hideSummary: false
+  showtoc: false
+  tocopen: false
+
+  # Omit label.text so each language uses its own title
+  # label:
+  #   icon: /apple-touch-icon.png
+  #   iconHeight: 35
+
+  socialIcons:
+    - name: github
+      url: "https://github.com/thehwang"
+    - name: rss
+      url: "index.xml"
+
+  cover:
+    hidden: true
+    hiddenInList: true
+    hiddenInSingle: false
+
+markup:
+  highlight:
+    noClasses: false
+    lineNos: false
+    guessSyntax: true
+  goldmark:
+    renderer:
+      unsafe: true
+
+pygmentsUseClasses: true
